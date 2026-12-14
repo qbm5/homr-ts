@@ -1,0 +1,36 @@
+{
+    "name":  "homr-web",
+    "version":  "0.1.0",
+    "description":  "Unofficial TypeScript/ONNX port of homr (optical music recognition) that runs in a browser Web Worker",
+    "license":  "AGPL-3.0-only",
+    "type":  "module",
+    "scripts":  {
+                    "build":  "vite build",
+                    "test":  "vitest run",
+                    "typecheck":  "tsc --noEmit",
+                    "models":  "node scripts/fetch-models.mjs"
+                },
+    "dependencies":  {
+                         "onnxruntime-web": "1.27.0"
+                     },
+    "devDependencies":  {
+                            "@types/node":  "^22.0.0",
+                            "jsdom":  "^29.1.1",
+                            "pngjs":  "^7.0.0",
+                            "tsx":  "^4.23.0",
+                            "typescript":  "~5.8.0",
+                            "vite":  "7.3.6",
+                            "vitest":  "3.2.6"
+                        },
+    "repository":  {
+                       "type":  "git",
+                       "url":  "https://github.com/qbm5/homr-web.git"
+                   },
+    "optionalDependencies":  {
+                                 "onnxruntime-node": "1.27.0"
+                             },
+    "overrides":  {
+                      "rollup":  "4.62.2",
+                      "esbuild":  "0.28.1"
+                  }
+}

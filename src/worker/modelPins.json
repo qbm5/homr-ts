@@ -1,0 +1,24 @@
+{
+  "segnet.onnx": {
+    "size": 57311361,
+    "sha256": "6ed36640db4ef5d223098b6d5efe4eda97c66b24a2c72faab8a018c749003a8d",
+    "stem": "segnet_308-3296ccd40960f90ca6ab9c035cca945675d30a0f",
+    "venvDir": "segmentation"
+  },
+  "encoder.onnx": {
+    "size": 52861122,
+    "sha256": "de27b33554d89cc9aed2128188fc24c9ba69c1209cea7686cb9c344a72076c37",
+    "stem": "encoder_pytorch_model_331-e10346542968cc71fbcce0c0696f3ac963f11ae1",
+    "venvDir": "transformer"
+  },
+  "decoder.onnx": {
+    "size": 47384924,
+    "sha256": "fb678135e00c5777071f04906e178019a80fb42bb3d4210b859604e3368f1739",
+    "stem": "decoder_pytorch_model_331-e10346542968cc71fbcce0c0696f3ac963f11ae1",
+    "venvDir": "transformer"
+  },
+  "decoder_loop.onnx": {
+    "size": 47351573,
+    "sha256": "d69e1536c26baa6713429d0d4585bffcda35779fe243f8c56af9082fe7a37777"
+  }
+}
