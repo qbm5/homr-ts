@@ -218,7 +218,7 @@ async function installOne(m, opts) {
       }
     }
 
-    const work = fs.mkdtempSync(path.join(os.tmpdir(), 'homr-web-'))
+    const work = fs.mkdtempSync(path.join(os.tmpdir(), 'homr-ts-'))
     try {
       const url = BASE_URL + m.stem + '.zip'
       console.log(`  ${m.key}: downloading ${url}`)

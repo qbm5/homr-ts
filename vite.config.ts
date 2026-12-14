@@ -1,7 +1,7 @@
 /// <reference types="vitest/config" />
 /**
  * Builds the engine as ONE standalone Web Worker file:
- *   <outDir>/homr-web.worker.js   (ES module worker)
+ *   <outDir>/homr-ts.worker.js   (ES module worker)
  *   <outDir>/manifest.json        (name, version, licence, source, model pins)
  *   <outDir>/LICENSE
  *
@@ -16,7 +16,7 @@ const here = path.dirname(fileURLToPath(import.meta.url))
 const outDir = process.env.ENGINE_OUT ? path.resolve(process.env.ENGINE_OUT) : path.join(here, 'dist')
 const pkg = JSON.parse(fs.readFileSync(path.join(here, 'package.json'), 'utf8'))
 const ortVersion = JSON.parse(fs.readFileSync(path.join(here, 'node_modules/onnxruntime-web/package.json'), 'utf8')).version
-const SOURCE_URL = 'https://github.com/qbm5/homr-web'
+const SOURCE_URL = 'https://github.com/qbm5/homr-ts'
 
 export default defineConfig({
   root: here,
@@ -29,7 +29,7 @@ export default defineConfig({
       input: path.join(here, 'src/worker/homrWorker.ts'),
       output: {
         format: 'es',
-        entryFileNames: 'homr-web.worker.js',
+        entryFileNames: 'homr-ts.worker.js',
         inlineDynamicImports: true,
         banner: `/*! ${pkg.name} ${pkg.version} | AGPL-3.0-only | source: ${SOURCE_URL} | derived from homr (https://github.com/liebharc/homr) */`,
       },
@@ -37,7 +37,7 @@ export default defineConfig({
   },
   plugins: [
     {
-      name: 'homr-web-notices',
+      name: 'homr-ts-notices',
       closeBundle() {
         if (!fs.existsSync(outDir)) return
         // onnxruntime-web references its wasm through `new URL(..., import.meta.url)`,
@@ -49,7 +49,7 @@ export default defineConfig({
         fs.writeFileSync(
           path.join(outDir, 'manifest.json'),
           JSON.stringify(
-            { name: pkg.name, version: pkg.version, license: pkg.license, source: SOURCE_URL, worker: 'homr-web.worker.js', onnxruntimeWeb: ortVersion, models: pins },
+            { name: pkg.name, version: pkg.version, license: pkg.license, source: SOURCE_URL, worker: 'homr-ts.worker.js', onnxruntimeWeb: ortVersion, models: pins },
             null,
             2,
           ) + '\n',

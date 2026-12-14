@@ -1,4 +1,4 @@
-# homr-web
+# homr-ts
 
 Unofficial TypeScript / ONNX port of [homr](https://github.com/liebharc/homr)
 (optical music recognition) that runs entirely in a browser Web Worker:
@@ -13,16 +13,28 @@ AGPL-3.0-only (see `LICENSE`), like homr itself. The homr ONNX models are
 AGPL-3.0 too. If you host this engine for other people, you must offer them
 this source, including your modifications.
 
+## Install
+
+```
+npm install @qbm5/homr-ts
+```
+
+The package ships the built worker (`dist/homr-ts.worker.js`), `dist/manifest.json`,
+the licence and the source. Copy `node_modules/@qbm5/homr-ts/dist/` to a folder your
+site serves (for example `/engine/`); do not bundle the worker into your own code if
+you want to keep the two programs separate. `npx homr-ts-models --dest <dir>` downloads
+the models.
+
 ## Build
 
 ```
 npm install
-npm run build      # -> dist/homr-web.worker.js, dist/manifest.json, dist/LICENSE
+npm run build      # -> dist/homr-ts.worker.js, dist/manifest.json, dist/LICENSE
 npm test
 npm run typecheck
 ```
 
-`npm run models` downloads homr's ONNX models from homr's GitHub release and
+`npm run models` (or `npx homr-ts-models`) downloads homr's ONNX models from homr's GitHub release and
 verifies them against the pinned sizes and hashes in `src/worker/modelPins.json`.
 
 ## Using it
@@ -32,7 +44,7 @@ model files and onnxruntime-web's wasm files, then talks to it with messages
 (`src/worker/protocol.ts` is the reference):
 
 ```js
-const worker = new Worker('/engine/homr-web.worker.js', { type: 'module' })
+const worker = new Worker('/engine/homr-ts.worker.js', { type: 'module' })
 worker.postMessage({
   type: 'init',
   modelBaseUrl: 'https://example.org/models-homr/', // segnet.onnx, encoder.onnx, decoder(_loop).onnx

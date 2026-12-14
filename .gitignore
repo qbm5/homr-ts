@@ -4,3 +4,4 @@ models/
 *.onnx
 .venv/
 __pycache__/
+*.tgz
