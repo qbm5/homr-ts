@@ -63,6 +63,12 @@ The wasm files under `wasmPaths` must come from the same onnxruntime-web version
 the worker was built with (`onnxruntimeWeb` in `dist/manifest.json`).
 Multithreaded WASM needs a cross-origin-isolated page (COOP/COEP headers).
 
+A `scan` request may add `keepSlursAndTies: true` (since 0.2.0). homr removes
+every slur and tie before it writes MusicXML; with this flag they stay, as
+`<slur>` and `<tied>` notations. They are the model's raw marks: a start can
+lack its stop, and most ties are reported as slurs, so clean them before use.
+Without the flag the output is homr's.
+
 ## Layout
 
 - `src/pre`, `src/detect`, `src/staff`, `src/transformer`, `src/score`: the port, stage by stage.

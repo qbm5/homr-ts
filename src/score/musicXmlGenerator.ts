@@ -28,6 +28,13 @@ export interface XmlGeneratorArguments {
   largePage: boolean | null
   metronome: number | null
   tempo: number | null
+  /**
+   * NOT in homr: keep the decoder's slur/tie marks as `<slur>`/`<tied>`
+   * notations instead of stripping them (homr's behaviour, the default).
+   * The marks are raw model output: unpaired starts/stops are possible and the
+   * model reports most ties as slurs. The consumer is expected to clean them.
+   */
+  keepSlursAndTies?: boolean
 }
 
 export const SIDECAR_XML_ARGS: XmlGeneratorArguments = { largePage: null, metronome: null, tempo: null }
@@ -464,8 +471,13 @@ function backup(duration: number): XmlEl {
   return b
 }
 
-export function buildNoteChord(noteChord: SymbolChord, state: ConversionState, chordDuration: Fraction): XmlEl[] {
-  const [, stripped] = noteChord.stripSlurTies()
+export function buildNoteChord(
+  noteChord: SymbolChord,
+  state: ConversionState,
+  chordDuration: Fraction,
+  keepSlursAndTies = false,
+): XmlEl[] {
+  const stripped = keepSlursAndTies ? noteChord : noteChord.stripSlurTies()[1]
   const byDuration = groupNotes(stripped.symbols)
   const result: XmlEl[] = []
   let finalDuration = new Fraction(0)
@@ -524,7 +536,7 @@ export function buildMeasures(args: XmlGeneratorArguments, voice: EncodedSymbol[
         const positions = group.intoPositions()
         positions.forEach((pos, posNo) => {
           const chordDuration = posNo === positions.length - 1 ? group.getDuration() : new Fraction(0)
-          for (const n of buildNoteChord(pos, state, chordDuration)) current.add(n)
+          for (const n of buildNoteChord(pos, state, chordDuration, args.keepSlursAndTies === true)) current.add(n)
         })
       }
       return

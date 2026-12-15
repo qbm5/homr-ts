@@ -107,6 +107,7 @@ async function scan(req: HomrScanRequest): Promise<void> {
       sessions,
       title: req.title,
       eol: '\n',
+      keepSlursAndTies: req.keepSlursAndTies === true,
       signal: ac.signal,
       onProgress: (p) => {
         const t = performance.now()

@@ -35,6 +35,13 @@ export interface HomrScanRequest {
   blob: Blob
   /** Written into <work-title> (homr's title OCR is not ported). */
   title: string
+  /**
+   * Since 0.2.0. Keep the model's slur/tie marks as `<slur>`/`<tied>`
+   * notations (default false = homr's output, which strips them). The marks
+   * are raw: starts and stops may be unpaired, and most ties come out as slurs.
+   * Older workers ignore the field.
+   */
+  keepSlursAndTies?: boolean
 }
 
 export interface HomrCancelRequest {

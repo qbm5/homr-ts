@@ -73,6 +73,12 @@ export interface ScanOptions {
   signal?: AbortSignal
   /** Segnet windows per session.run (default 8, homr's). Does not change the output. */
   segnetBatchSize?: number
+  /**
+   * Keep the model's slur/tie marks as `<slur>`/`<tied>` notations. Default
+   * false = homr's output (it strips them). Raw model output: see
+   * XmlGeneratorArguments.keepSlursAndTies.
+   */
+  keepSlursAndTies?: boolean
 }
 
 export interface ScanDiagnostics {
@@ -253,7 +259,11 @@ export async function scanPage(input: DecodedImage | { bgr: BgrImage }, opts: Sc
     // ---- (d) tokens -> MusicXML
     report({ phase: 'musicxml' }, BUDGET.staffsEnd)
     t = now()
-    const musicxml = scoreToMusicXml(staged.page, { title: opts.title ?? '', eol: opts.eol ?? '\n' })
+    const musicxml = scoreToMusicXml(staged.page, {
+      title: opts.title ?? '',
+      eol: opts.eol ?? '\n',
+      keepSlursAndTies: opts.keepSlursAndTies === true,
+    })
     ms.musicxml = now() - t
     ms.total = now() - tStart
     report({ phase: 'done' }, 1)

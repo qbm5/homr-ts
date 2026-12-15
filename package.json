@@ -1,6 +1,6 @@
 {
   "name": "@qbm5/homr-ts",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Unofficial TypeScript/ONNX port of homr (optical music recognition) as a standalone browser Web Worker: sheet music image in, MusicXML out",
   "license": "AGPL-3.0-only",
   "type": "module",

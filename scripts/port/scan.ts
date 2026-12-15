@@ -5,7 +5,9 @@
  *
  *   npx tsx scripts/homr-port/scan.ts <image> <out.musicxml> [--eol crlf|lf] [--json diag.json]
  *       [--models public/models-homr] [--title ""] [--decode auto|pngjs|cv2]
- *       [--rgba <file.rgba> --size WxH]
+ *       [--rgba <file.rgba> --size WxH] [--slurs]
+ *
+ * --slurs keeps slur/tie marks (ScanOptions.keepSlursAndTies; not homr's output).
  *
  * Decoding (the pixels must equal cv2.imread's for parity):
  *   PNG  -> pngjs (RGBA; alpha dropped, not composited = cv2 IMREAD_COLOR).
@@ -38,10 +40,11 @@ interface Args {
   decode: 'auto' | 'pngjs' | 'cv2'
   rgba: string
   size: string
+  slurs: boolean
 }
 
 function parseArgs(argv: string[]): Args {
-  const a: Args = { image: '', out: '', eol: '\r\n', json: '', models: path.join(REPO, 'models'), title: '', decode: 'auto', rgba: '', size: '' }
+  const a: Args = { image: '', out: '', eol: '\r\n', json: '', models: path.join(REPO, 'models'), title: '', decode: 'auto', rgba: '', size: '', slurs: false }
   const pos: string[] = []
   for (let i = 0; i < argv.length; i++) {
     const v = argv[i]
@@ -55,6 +58,7 @@ function parseArgs(argv: string[]): Args {
     else if (v === '--decode') a.decode = argv[++i] as Args['decode']
     else if (v === '--rgba') a.rgba = argv[++i]
     else if (v === '--size') a.size = argv[++i]
+    else if (v === '--slurs') a.slurs = true
     else if (v.startsWith('--')) throw new Error(`unknown option ${v}`)
     else pos.push(v)
   }
@@ -127,6 +131,7 @@ async function main() {
       sessions: { segnet, encoder, decoder: decoderS },
       title: args.title,
       eol: args.eol,
+      keepSlursAndTies: args.slurs,
       onProgress,
     })
     fs.mkdirSync(path.dirname(path.resolve(args.out)), { recursive: true })
@@ -160,7 +165,7 @@ async function main() {
   }
 }
 
-const isMain = process.argv[1] && path.resolve(process.argv[1]).toLowerCase().endsWith(path.join('homr-port', 'scan.ts'))
+const isMain = process.argv[1] && path.resolve(process.argv[1]).toLowerCase().endsWith(path.join('port', 'scan.ts'))
 if (isMain) {
   main().catch((e) => {
     console.error(e)
