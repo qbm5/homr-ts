@@ -1,7 +1,7 @@
 /**
  * Encoder side of homr's Staff2Score: ConvertToArray + encoder session run.
  *
- * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0.
+ * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0 with the homr app permission.
  * Python sources: homr/transformer/staff2score.py (ConvertToArray, predict),
  * homr/transformer/encoder_inference.py.
  *

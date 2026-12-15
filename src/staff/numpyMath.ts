@@ -3,7 +3,7 @@
  * glue so that homr's `np.mean(np.diff(y))`, `np.median(...)` etc. reproduce
  * bit for bit.
  *
- * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0; the
+ * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0 with the homr app permission; the
  * algorithms are numpy 2.5.2's (DOUBLE_add reduce -> pairwise summation,
  * verified empirically: the reduction starts from 0.0 and runs the pairwise
  * sum over ALL elements, the first element is not special-cased).

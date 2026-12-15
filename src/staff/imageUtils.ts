@@ -2,7 +2,7 @@
  * Image helpers of homr's stage (c): crop, TrOMR canvas sizing and placement,
  * black-edge-contour removal.
  *
- * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0.
+ * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0 with the homr app permission.
  * Python sources: homr/image_utils.py, homr/staff_parsing.py
  * (get_tr_omr_canvas_size, center_image_on_canvas,
  * remove_black_contours_at_edges_of_image).

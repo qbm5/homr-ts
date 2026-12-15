@@ -1,7 +1,7 @@
 /**
  * cv::theRNG(), cv2.fitEllipse and cv2.ellipse2Poly, bit-exact ports for the homr detect stage.
  *
- * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0.
+ * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0 with the homr app permission.
  * Port of OpenCV 5.0.0 modules/geometry/src/shapedescr.cpp (fitEllipse, fitEllipseDirect,
  * fitEllipseNoDirect, getOfs), modules/core/src/lapack.cpp (JacobiSVDImpl_, SVBkSbImpl_, solve),
  * modules/core/src/lda.cpp (EigenvalueDecomposition orthes/hqr2, eigenNonSymmetric),

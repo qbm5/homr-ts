@@ -2,7 +2,7 @@
  * Rotated-rectangle primitives: minAreaRect, boxPoints, pointPolygonTest,
  * rotatedRectangleIntersection (flag only).
  *
- * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0.
+ * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0 with the homr app permission.
  * Port of OpenCV 5.0.0 modules/geometry rotcalipers.cpp, convhull.cpp (integer
  * Sklansky path), geometry.cpp (pointPolygonTest), intersection.cpp and
  * core/src/types.cpp (RotatedRect::points) (Apache-2.0).

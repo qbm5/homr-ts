@@ -1,7 +1,7 @@
 /**
  * Combines noteheads with stems, splits clumped noteheads and adds notes to staffs.
  *
- * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0.
+ * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0 with the homr app permission.
  * Python source: homr/note_detection.py (NoteheadWithStem, adjust_bbox, get_center, check_bbox_size,
  * split_clumps_of_noteheads, combine_noteheads_with_stems, add_notes_to_staffs).
  * Not ported: draw_onto_image (debug), eprint logging.

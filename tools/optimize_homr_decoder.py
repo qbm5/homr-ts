@@ -25,8 +25,9 @@ HOW TO REPRODUCE
   <spikeDump> is a directory holding test1/ test2/ ... each with meta.json and
   staff_NN.encoder.f32 (raw float32 [1,S,512] encoder output).
 
-Derived from homr (AGPL-3.0), https://github.com/liebharc/homr ; this derived
-model and this script are therefore AGPL-3.0 as well.
+This script is AGPL-3.0.  The derived model is adapted from the homr model
+weights (https://github.com/liebharc/homr), which are licensed under
+CC BY-SA 4.0, and is CC BY-SA 4.0 as well; see NOTICE.md for the credit line.
 
 I/O CONTRACT of decoder_loop.onnx
   Inputs

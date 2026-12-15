@@ -1,7 +1,7 @@
 /**
  * cv2.fillConvexPoly for single-channel uint8 images (LINE_8, shift = 0).
  *
- * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0:
+ * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0 with the homr app permission:
  * homr/staff_dewarping.py (PiecewiseAffineTransform.warp_image triangle mask).
  * Port of OpenCV 5.0.0 modules/imgproc/src/drawing.cpp (Apache-2.0):
  * FillConvexPoly, Line, LineIterator::init, clipLine, ICV_HLINE.

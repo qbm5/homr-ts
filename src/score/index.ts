@@ -1,4 +1,4 @@
-// Derived from homr (https://github.com/liebharc/homr), AGPL-3.0.
+// Derived from homr (https://github.com/liebharc/homr), AGPL-3.0 with the homr app permission.
 // Stage (d) of the homr TS port: decoder tokens -> MusicXML, i.e. what homr
 // 0.6.2's main.process_image does after the staff transformer returns:
 // staff_parsing.parse_staffs (symbol side) + music_xml_generator.generate_xml

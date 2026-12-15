@@ -1,7 +1,7 @@
 /**
  * Morphology primitives (getStructuringElement, dilate, erode, subtract) for the homr stage (b) port.
  *
- * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0.
+ * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0 with the homr app permission.
  * Port of OpenCV 5.0.0 modules/imgproc/src/morph.dispatch.cpp getStructuringElement and the semantics of
  * morph.simd.hpp / arithm.cpp (Apache-2.0).
  * Python source: homr/brace_dot_detection.py (prepare_brace_dot_image), homr/bar_line_detection.py,

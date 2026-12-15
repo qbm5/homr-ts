@@ -2,7 +2,7 @@
  * Input/output types for stage (c) of the homr TS port:
  * detected staffs + page image -> per-staff token streams (ScorePageInput).
  *
- * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0.
+ * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0 with the homr app permission.
  * Python sources: homr/model.py (MultiStaff, Staff, StaffPoint),
  * homr/staff_parsing.py (parse_staffs).
  *

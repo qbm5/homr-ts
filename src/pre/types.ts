@@ -2,7 +2,7 @@
  * Shared types and exact-arithmetic helpers for the homr stage-(a) port
  * (image -> segmentation predictions).
  *
- * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0.
+ * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0 with the homr app permission.
  * Python sources: homr/main.py (load_and_preprocess_predictions), homr/model.py
  * (InputPredictions), plus OpenCV's cvtColor(COLOR_BGR2GRAY) 8-bit formula.
  *

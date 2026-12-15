@@ -1,4 +1,4 @@
-// Derived from homr (https://github.com/liebharc/homr), AGPL-3.0.
+// Derived from homr (https://github.com/liebharc/homr), AGPL-3.0 with the homr app permission.
 // Symbol-side part of homr/staff_parsing.py (`parse_staffs`) and
 // homr/staff_parsing_tromr.py (`predict_best`), homr 0.6.2.
 //

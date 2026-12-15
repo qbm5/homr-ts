@@ -1,4 +1,4 @@
-// Derived from homr (https://github.com/liebharc/homr), AGPL-3.0.
+// Derived from homr (https://github.com/liebharc/homr), AGPL-3.0 with the homr app permission.
 // Python sources: homr/transformer/staff2score.py, encoder_inference.py, decoder_inference.py.
 // Public entry of the staff transformer (encoder + greedy decoder) with injected ort + sessions.
 export { createStaff2Score } from './staff2score'

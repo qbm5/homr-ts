@@ -1,7 +1,7 @@
 /**
  * Numeric constants and tolerance helpers of homr's staff detection.
  *
- * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0.
+ * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0 with the homr app permission.
  * Python source: homr/constants.py (all of it).
  *
  * Parity notes:

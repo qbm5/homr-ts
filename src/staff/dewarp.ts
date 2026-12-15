@@ -2,7 +2,7 @@
  * Staff dewarping: span/optimal point lines from the staff grid, a Delaunay
  * based piecewise affine transform, and the triangle-wise image warp.
  *
- * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0.
+ * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0 with the homr app permission.
  * Python source: homr/staff_dewarping.py (calculate_span_and_optimal_points,
  * calculate_dewarp_transformation, PiecewiseAffineTransform, DelaunayTriangulation,
  * dewarp_staff_image).

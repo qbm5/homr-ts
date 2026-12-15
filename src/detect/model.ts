@@ -1,7 +1,7 @@
 /**
  * Domain model of detected staffs and the symbols on them.
  *
- * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0.
+ * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0 with the homr app permission.
  * Python source: homr/model.py (InputPredictions, SymbolOnStaff, Accidental, Rest, StemDirection,
  * NoteHeadType, note_names, Note, BarLine, Clef, StaffPoint, Staff, MultiStaff).
  * Not ported: draw_onto_image (debug).

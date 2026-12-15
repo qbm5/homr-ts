@@ -1,4 +1,4 @@
-// Derived from homr (https://github.com/liebharc/homr), AGPL-3.0.
+// Derived from homr (https://github.com/liebharc/homr), AGPL-3.0 with the homr app permission.
 // Reproduces the serialisation of the Python `musicxml` 1.4 package / xml.etree
 // (ET.indent(space="  ") + ET.tostring) as used by homr's music_xml_generator.py:
 // XSD child ordering, the lib's value validation and maxOccurs checks, and the

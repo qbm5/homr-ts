@@ -1,7 +1,7 @@
 /**
  * Stage (b) of the homr pipeline: segmentation predictions -> detected staffs with notes.
  *
- * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0.
+ * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0 with the homr app permission.
  * Python source: homr/main.py. Stage boundary: from the start of predict_symbols(debug, predictions) to the
  * end of detect_staffs_in_image(...) (i.e. including `return multi_staffs, predictions.preprocessed`),
  * EXCLUDING load_and_preprocess_predictions (stage (a)), detect_title (title OCR) and all Debug output.

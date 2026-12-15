@@ -2,7 +2,7 @@
  * Stage (c) of the homr port: staff regions -> dewarped TrOMR input images ->
  * transformer token streams (the pixel side of homr's parse_staffs).
  *
- * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0.
+ * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0 with the homr app permission.
  * Python source: homr/staff_parsing.py (parse_staffs).
  */
 import type { GrayImage } from '../pre/types'

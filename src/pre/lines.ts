@@ -1,7 +1,7 @@
 /**
  * make_lines_stronger for homr's call make_lines_stronger(staff, (1, 2)).
  *
- * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0.
+ * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0 with the homr app permission.
  * Python source: homr/staff_detection.py (make_lines_stronger).
  *
  * getStructuringElement(MORPH_ELLIPSE, (1,2)) is the 2-row, 1-column element

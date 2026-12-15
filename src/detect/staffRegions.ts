@@ -1,7 +1,7 @@
 /**
  * Vertical extents of already detected staffs.
  *
- * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0.
+ * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0 with the homr app permission.
  * Python source: homr/staff_regions.py (get_center_min_max_y, StaffRegions).
  *
  * Parity notes: comparisons are strict (`<` / `>`) as in Python; the "no staff" sentinels are

@@ -2,7 +2,7 @@
  * Staff / StaffPoint arithmetic of homr's stage (c): unit size, grid -> Staff
  * summary, `Staff.get_at` and the coordinate transform used by `_dewarp_staff`.
  *
- * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0.
+ * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0 with the homr app permission.
  * Python sources: homr/model.py (StaffPoint, Staff), homr/staff_parsing.py
  * (_dewarp_staff), homr/constants.py (staff_position_tolerance).
  */

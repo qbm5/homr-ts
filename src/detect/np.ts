@@ -1,7 +1,7 @@
 /**
  * numpy 2.5.2 / CPython numeric emulation used by the homr stage (b) port.
  *
- * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0 (numpy semantics that homr's code relies on).
+ * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0 with the homr app permission (numpy semantics that homr's code relies on).
  * Emulates numpy (BSD-3) `loops_utils.h.src` pairwise_sum, `_methods.py` _mean/_var/_std, np.median,
  * np.argsort(kind='quicksort') for float64 and CPython float_floor_div / float round().
  * Python source: homr/staff_detection.py, homr/find_peaks.py (np.mean, np.std, np.median, np.argsort, //, round).

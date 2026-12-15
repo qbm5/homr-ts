@@ -1,7 +1,7 @@
 /**
  * Bar line candidate image preparation and size filtering.
  *
- * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0.
+ * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0 with the homr app permission.
  * Python source: homr/bar_line_detection.py (prepare_bar_line_image, detect_bar_lines).
  *
  * Parity-relevant behaviours reproduced:

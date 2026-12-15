@@ -1,7 +1,7 @@
 /**
  * Port of homr's autocrop (find the sheet of paper in a photo and crop to it).
  *
- * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0.
+ * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0 with the homr app permission.
  * Python source: homr/autocrop.py
  *
  * OpenCV 5.0.0 behaviours reproduced:

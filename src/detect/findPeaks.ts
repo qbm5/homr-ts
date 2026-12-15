@@ -1,7 +1,7 @@
 /**
  * Peak finding (scipy-free) for the homr stage (b) port.
  *
- * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0.
+ * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0 with the homr app permission.
  * Python source: homr/find_peaks.py (find_peaks).
  *
  * Parity-relevant behaviours reproduced:

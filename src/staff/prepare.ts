@@ -2,7 +2,7 @@
  * homr prepare_staff_image: crop a staff region out of the page, dewarp it,
  * remove black edge contours and centre it on the 1280x256 TrOMR canvas.
  *
- * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0.
+ * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0 with the homr app permission.
  * Python source: homr/staff_parsing.py (prepare_staff_image, _dewarp_staff).
  */
 import type { GrayImage } from '../pre/types'

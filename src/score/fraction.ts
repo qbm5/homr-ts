@@ -1,4 +1,4 @@
-// Derived from homr (https://github.com/liebharc/homr), AGPL-3.0.
+// Derived from homr (https://github.com/liebharc/homr), AGPL-3.0 with the homr app permission.
 // Exact rational arithmetic standing in for Python's `fractions.Fraction`, as
 // used by homr/transformer/vocabulary.py and homr/music_xml_generator.py.
 // Numerators/denominators stay small (note durations), so plain JS integers

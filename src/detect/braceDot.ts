@@ -1,7 +1,7 @@
 /**
  * Brace / bracket / grand staff line detection (connections between neighbouring staffs).
  *
- * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0.
+ * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0 with the homr app permission.
  * Python source: homr/brace_dot_detection.py (prepare_brace_dot_image, _filter_for_tall_elements,
  * _get_connections_between_staffs_at_bar_lines / _at_clefs / _at_lines, _get_connections_between_staffs,
  * _merge_multi_staff_if_they_share_a_staff, _create_grandstaffs, find_braces_brackets_and_grand_staff_lines).

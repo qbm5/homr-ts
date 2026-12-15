@@ -1,5 +1,5 @@
 /**
- * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0.
+ * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0 with the homr app permission.
  * Python source: homr/resize.py (calc_target_image_size, resize_image).
  * Reproduces Pillow 12.3.0 Image.resize(..., BICUBIC) on 3-channel 8-bit
  * images bit-exactly (two-pass separable convolution, 22-bit fixed point).

@@ -1,5 +1,5 @@
 /**
- * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0.
+ * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0 with the homr app permission.
  * Python sources: homr/staff_parsing.py (prepare_staff_image,
  * center_image_on_canvas — the `cv2.resize(img, (w, h))` calls).
  *

@@ -1,7 +1,7 @@
 /**
  * Dump-format (de)serialisers, trace recorder and comparison helpers for the homr stage-(b) port.
  *
- * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0.
+ * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0 with the homr app permission.
  * Mirrors sidecar/tools/dump_homr_detect.py (the Python dumper that produced the goldens):
  *  - serializers TS object -> dump JSON (rbox / ell / bbox / segment / anchor / rawstaff / staffpoint /
  *    note / staff / multistaff) with the dumper's index-reference rules (identity maps, first index wins

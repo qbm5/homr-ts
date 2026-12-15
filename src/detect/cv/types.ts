@@ -1,7 +1,7 @@
 /**
  * Shared geometry types for the homr stage-(b) OpenCV primitive ports.
  *
- * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0, and from
+ * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0 with the homr app permission, and from
  * OpenCV 5.0.0 (Apache-2.0) data layouts.
  *
  * Conventions:

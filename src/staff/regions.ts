@@ -1,7 +1,7 @@
 /**
  * System-count normalisation and staff regions.
  *
- * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0.
+ * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0 with the homr app permission.
  * Python sources: homr/staff_parsing.py (_ensure_same_number_of_staffs,
  * _is_close_to_image_top_or_bottom, _calculate_region), homr/staff_regions.py,
  * homr/model.py (MultiStaff.break_apart).

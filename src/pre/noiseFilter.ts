@@ -1,7 +1,7 @@
 /**
  * Noise filtering of segmentation predictions.
  *
- * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0.
+ * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0 with the homr app permission.
  * Python source: homr/noise_filtering.py.
  *
  * Probed facts (numpy 2.5.2 / cv2 5.0.0 on the dev machine):

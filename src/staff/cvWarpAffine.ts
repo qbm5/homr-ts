@@ -2,7 +2,7 @@
  * cv2.getAffineTransform + cv2.warpAffine(INTER_LINEAR, BORDER_CONSTANT) for
  * 8-bit single-channel images, bit-exact with opencv-python 5.0.0 (x64, AVX2 dispatch).
  *
- * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0:
+ * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0 with the homr app permission:
  * homr/staff_dewarping.py (PiecewiseAffineTransform.estimate / warp_image).
  *
  * Port of OpenCV 5.0.0 modules/geometry/src/geometry.cpp (getAffineTransform),

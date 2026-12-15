@@ -3,7 +3,7 @@
  * `MultiStaff`/`Staff` objects (detect/model.ts) -> the plain data stage (c)
  * reads (`MultiStaffData`/`StaffData`, staff/types.ts).
  *
- * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0.
+ * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0 with the homr app permission.
  * Python source: homr/model.py (MultiStaff, Staff, StaffPoint) — the attributes
  * homr/staff_parsing.py reads from detect_staffs_in_image's result.
  *

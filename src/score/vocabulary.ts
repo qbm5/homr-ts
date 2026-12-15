@@ -1,4 +1,4 @@
-// Derived from homr (https://github.com/liebharc/homr), AGPL-3.0.
+// Derived from homr (https://github.com/liebharc/homr), AGPL-3.0 with the homr app permission.
 // Port of homr/transformer/vocabulary.py (homr 0.6.2): the five decoder
 // vocabularies (built in code, index-for-index identical to Python's),
 // EncodedSymbol with its duration/tuplet/articulation helpers, and the

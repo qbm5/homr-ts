@@ -1,7 +1,7 @@
 /**
  * Bounding rectangles of cv2.findContours(binary, RETR_TREE, CHAIN_APPROX_SIMPLE).
  *
- * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0:
+ * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0 with the homr app permission:
  * homr/staff_parsing.py (remove_black_contours_at_edges_of_image).
  * Behaviour reference: OpenCV 5.0.0 modules/imgproc/src/contours_new.cpp,
  * contours_common.* (Apache-2.0). This is NOT a port of the border tracer: the

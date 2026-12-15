@@ -1,6 +1,6 @@
 {
   "name": "@qbm5/homr-ts",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Unofficial TypeScript/ONNX port of homr (optical music recognition) as a standalone browser Web Worker: sheet music image in, MusicXML out",
   "license": "AGPL-3.0-only",
   "type": "module",
@@ -26,6 +26,9 @@
   },
   "files": [
     "dist",
+    "LICENSE_EXCEPTION.md",
+    "NOTICE.md",
+    "licenses",
     "src",
     "scripts/fetch-models.mjs",
     "tools/optimize_homr_decoder.py"

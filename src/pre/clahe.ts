@@ -1,5 +1,5 @@
 /**
- * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0.
+ * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0 with the homr app permission.
  * Python source: homr/color_adjust.py (apply_clahe).
  * Reproduces OpenCV 5.0.0 cv2.createCLAHE(clipLimit, tileGridSize).apply()
  * on 8-bit single-channel images bit-exactly (float32 arithmetic emulated

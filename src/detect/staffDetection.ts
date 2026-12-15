@@ -1,7 +1,7 @@
 /**
  * Staff detection: staff-line fragments + anchors -> raw staffs -> resampled Staff grids.
  *
- * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0.
+ * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0 with the homr app permission.
  * Python source: homr/staff_detection.py (prepare_staff_image, StaffLineSegment, StaffAnchor,
  * _get_all_contours, RawStaff, get_staff_for_anchor, find_raw_staffs_by_connecting_line_fragments,
  * remove_duplicate_staffs, connect_staff_lines, are_lines_crossing, are_lines_parallel,

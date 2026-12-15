@@ -1,7 +1,7 @@
 /**
  * Bounding boxes / ellipses of detected symbols and the box-merging used by homr.
  *
- * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0.
+ * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0 with the homr app permission.
  * Python source: homr/bounding_boxes.py (calculate_edges_of_rotated_rectangle,
  * do_polygons_overlap, AnyPolygon, BoundingBox, AngledBoundingBox, RotatedBoundingBox,
  * BoundingEllipse, _has_box_valid_size, create_rotated_bounding_boxes,

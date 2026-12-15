@@ -1,7 +1,7 @@
 /**
  * homr stage (a): decoded image -> segmentation predictions (InputPredictions).
  *
- * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0.
+ * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0 with the homr app permission.
  * Python source: homr/main.py (load_and_preprocess_predictions, get_predictions),
  * composed from the ports in this directory:
  *   autocrop.py -> autocrop.ts, resize.py -> resize.ts, color_adjust.py -> clahe.ts,

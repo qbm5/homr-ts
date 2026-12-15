@@ -1,4 +1,4 @@
-// Derived from homr (https://github.com/liebharc/homr), AGPL-3.0.
+// Derived from homr (https://github.com/liebharc/homr), AGPL-3.0 with the homr app permission.
 // Port of homr/music_xml_generator.py (homr 0.6.2): EncodedSymbol staffs -> MusicXML
 // string, byte-identical to `generate_xml(...).to_string()` of the Python musicxml lib.
 // Python eprint() diagnostics are dropped; Python exceptions become Errors whose

@@ -1,7 +1,7 @@
 /**
  * Greedy autoregressive decoder of homr's Staff2Score.
  *
- * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0.
+ * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0 with the homr app permission.
  * Python sources: homr/transformer/decoder_inference.py (ScoreDecoder.generate),
  * homr/transformer/configs.py (max_seq_len, bos/eos/nonote tokens).
  */

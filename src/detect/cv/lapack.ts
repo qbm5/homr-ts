@@ -3,7 +3,7 @@
  * with at least 25 rows: dgesdd('O') on the transposed design matrix (hal_internal.cpp
  * lapack_SVD64f), i.e. Path 2 of dgesdd (M >> N, JOBZ = 'O').
  *
- * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0.
+ * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0 with the homr app permission.
  * Port of OpenCV 5.0.0 modules/core/src/hal_internal.cpp and 3rdparty/clapack (LAPACK 3.9.0 via
  * f2c: dgesdd.c, dgemm.c, dgemv.c, dlarf.c, dnrm2.c, dlapy2.c, dlartg.c, dorgqr.c, dormqr.c,
  * dlange.c, dlaset.c, dlacpy, dscal/dswap/drot, dlamch_custom.c, pow_di.c) (Apache-2.0 / LAPACK

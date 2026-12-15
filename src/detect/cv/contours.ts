@@ -1,7 +1,7 @@
 /**
  * cv2.findContours(RETR_TREE, CHAIN_APPROX_SIMPLE) for 8-bit single-channel masks.
  *
- * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0.
+ * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0 with the homr app permission.
  * Port of OpenCV 5.0.0 modules/imgproc/src/contours_new.cpp + contours_common.{hpp,cpp} (Apache-2.0).
  * Python source: homr/main.py, bar_line_detection.py, ... (every cv2.findContours(img, RETR_TREE, CHAIN_APPROX_SIMPLE)[0])
  *

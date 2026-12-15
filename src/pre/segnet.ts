@@ -1,7 +1,7 @@
 /**
  * Segnet sliding-window inference + patch merge (image -> 5 class masks).
  *
- * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0.
+ * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0 with the homr app permission.
  * Python source: homr/segmentation/inference_segnet.py (inference,
  * extract_patch, merge_patches, Segnet.run).
  *

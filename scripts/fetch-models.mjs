@@ -17,7 +17,10 @@
 // the same URL homr's own `download_weights` uses), extract `<stem>.onnx`,
 // verify, and move it into place. Nothing unverified is ever left at dest.
 //
-// Licence: homr and its models are AGPL-3.0 (https://github.com/liebharc/homr).
+// Licence: the homr model weights are CC BY-SA 4.0
+// (https://github.com/liebharc/homr/blob/main/LICENSE_WEIGHTS.md). decoder_loop.onnx
+// is adapted from them and is CC BY-SA 4.0 too. A MODELS-NOTICE.txt with the
+// credit lines is written next to the models; keep it with them.
 //
 // About the 40-hex suffix in the stem names (e.g. segnet_308-3296ccd4...): it
 // does not match the md5/sha1/sha256 prefix of the onnx or of the zip; it is a
@@ -286,10 +289,21 @@ async function installLoopDecoder(opts) {
   }
 }
 
+const MODELS_NOTICE = `segnet.onnx, encoder.onnx, decoder.onnx:
+homr model weights by the homr contributors, https://github.com/liebharc/homr,
+licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/legalcode).
+
+decoder_loop.onnx:
+homr model weights by the homr contributors, https://github.com/liebharc/homr,
+modified by homr-ts (https://github.com/qbm5/homr-ts): the unchanged decoder graph
+is wrapped in an ONNX Loop and initializers of an unused branch are dropped.
+Licensed under CC BY-SA 4.0.
+`
+
 async function main() {
   const opts = parseArgs(process.argv.slice(2))
   const list = MODELS.filter((m) => !opts.only || opts.only.includes(m.key))
-  console.log(`homr models -> ${opts.dest} (AGPL-3.0, from liebharc/homr)`)
+  console.log(`homr models -> ${opts.dest} (CC BY-SA 4.0, from liebharc/homr)`)
   const results = []
   let failed = 0
   for (const m of list) {
@@ -310,6 +324,7 @@ async function main() {
       results.push([LOOP_DECODER.key, `FAILED: ${err.message}`])
     }
   }
+  if (failed < list.length) fs.writeFileSync(path.join(opts.dest, 'MODELS-NOTICE.txt'), MODELS_NOTICE)
   console.log('\nSummary:')
   for (const [k, r] of results) console.log(`  ${k.padEnd(8)} ${r}`)
   if (failed) {

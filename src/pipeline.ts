@@ -1,7 +1,7 @@
 /**
  * The homr TS port end to end: decoded page image -> MusicXML text.
  *
- * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0.
+ * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0 with the homr app permission.
  * Python source: homr/main.py (process_image -> detect_staffs_in_image ->
  * parse_staffs -> generate_xml -> write), with title OCR replaced by the
  * caller's `title` (homr's detect_title is not ported; "" = the sidecar run

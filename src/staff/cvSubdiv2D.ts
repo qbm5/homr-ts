@@ -1,7 +1,7 @@
 /**
  * cv2.Subdiv2D Delaunay triangulation (insert + getTriangleList), bit-exact.
  *
- * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0.
+ * Derived from homr (https://github.com/liebharc/homr), AGPL-3.0 with the homr app permission.
  * Python source: homr/staff_dewarping.py (DelaunayTriangulation._triangulate).
  * Port of OpenCV 5.0.0 modules/geometry/src/subdivision2d.cpp (Apache-2.0).
  *
